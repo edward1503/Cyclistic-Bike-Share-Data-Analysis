@@ -1,6 +1,12 @@
-# Cyclistic-Bike-Share-Data-Analysis
+# Cyclistic bike-share analysis
 
-This repository contains the code and documentation for a Data Analysis Project conducted on Cyclistic's bike-share data. The project is organized into several phases, based on the APPASA process (Ask - Prepare - Process - Analyze - Share - Act), including data cleaning,  data visualizations and recommendations. You can also check this [notebook](https://www.kaggle.com/code/nguynnc/how-does-a-bike-share-navigate-speedy-success?scriptVersionId=174625059) on Kaggle.
+## How do casual riders differ from annual members?
+
+In this case study, casual riders took trips that averaged **about 50% longer** than members’ trips. Weekend and summer riding patterns suggested a practical experiment for the marketing team: test membership offers aimed at leisure riders during those periods.
+
+The analysis covers trip data cleanup, rider comparisons and recommendations. The proposed campaign was not evaluated.
+
+[Explore the analysis notebook](https://www.kaggle.com/code/nguynnc/how-does-a-bike-share-navigate-speedy-success?scriptVersionId=174625059) · [See recommendations](#phase-6-act)
 
 ## Table of Contents
 
